@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Salary Predictor</title>
+</head>
+<body>
+    <h2>Enter Years of Experience</h2>
+    <form action="/predict1" method="post">
+        <input type="text" name="years_experience" required>
+        <input type="submit" value="Predict Salary amount">
+    </form>
+    <h3>{{ prediction_text }}</h3>
+</body>
+</html>
