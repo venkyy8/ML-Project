@@ -8,24 +8,6 @@ interactive Streamlit web app.
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30%2B-FF4B4B)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E)
 ![License](https://img.shields.io/badge/License-MIT-green)
-
----
-
-## 📖 Table of Contents
-
-- [What it does](#-what-it-does)
-- [How it works](#-how-it-works)
-- [Tech stack](#-tech-stack)
-- [Dataset](#-dataset)
-- [Project structure](#-project-structure)
-- [Installation](#-installation)
-- [Running the app](#-running-the-app)
-- [Build the model from scratch](#-build-the-model-from-scratch)
-- [Known issues](#-known-issues)
-- [What makes this project interesting](#-what-makes-this-project-interesting)
-- [Future improvements](#-future-improvements)
-- [License](#-license)
-
 ---
 
 ## 🎯 What it does
