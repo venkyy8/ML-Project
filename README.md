@@ -48,21 +48,6 @@ To optimize each model, we utilized **`RandomizedSearchCV`**:
 
 ---
 
-## 🏆 Model Comparison Results
-
-After running the full pipeline, here is the leaderboard (sorted by Accuracy):
-
-| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **XGBoost** | **80.3%** | 66.1% | 53.2% | 58.9% | **0.840** |
-| **Logistic Regression** | 80.0% | 63.8% | **57.2%** | **60.3%** | 0.835 |
-| SVM | 79.6% | 63.4% | 54.8% | 58.8% | 0.827 |
-| Gradient Boosting | 79.6% | 65.1% | 50.0% | 56.5% | 0.840 |
-| LightGBM | 79.6% | 63.2% | 55.6% | 59.1% | 0.834 |
-| Random Forest | 79.1% | 63.1% | 51.3% | 56.6% | 0.832 |
-| Decision Tree | 77.8% | 65.5% | 35.0% | 45.6% | 0.806 |
-| KNN | 75.0% | 53.1% | 51.3% | 52.2% | 0.775 |
-
 ### 💡 Key Findings & Business Insights:
 1.  **Simple beats Complex:** **Logistic Regression** (a simple linear model) actually achieved the highest **F1-Score (60.3%)** and **Recall (57.2%)**. It beat highly complex models like Random Forest.
 2.  **The Precision-Recall Tradeoff:** XGBoost had the highest Accuracy (80.3%) and Precision (66.1%). However, its Recall was lower. 
@@ -70,14 +55,3 @@ After running the full pipeline, here is the leaderboard (sorted by Accuracy):
 
 ---
 
-## 📁 Repository Structure
-```text
-├── data/                   # Raw and processed datasets
-├── notebooks/              # Jupyter Notebooks for EDA and modeling
-│   ├── 01_data_cleaning.ipynb
-│   └── 02_model_benchmarking.ipynb
-├── src/                    # Modular Python scripts
-│   ├── preprocess.py       # Data cleaning and scaling
-│   └── train.py            # Training and tuning loops
-├── requirements.txt        # Dependencies
-└── README.md
