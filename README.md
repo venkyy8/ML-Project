@@ -57,15 +57,3 @@ Because loan approval is a high-stakes decision, **Accuracy alone is not enough*
 *   **ROC-AUC:** The model's ability to separate good loans from bad loans.
 
 ---
-
-## 📁 Repository Structure
-```text
-├── data/                   # Raw and processed datasets
-│   └── loan_approval_dataset.csv
-├── notebooks/              # Jupyter Notebooks
-│   └── LOAN.ipynb          # Main EDA and Modeling notebook
-├── src/                    # Modular Python scripts (optional)
-│   ├── preprocess.py       # Data cleaning logic
-│   └── train.py            # Model training logic
-├── requirements.txt        # Python dependencies
-└── README.md
